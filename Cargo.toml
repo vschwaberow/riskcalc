@@ -1,0 +1,24 @@
+[package]
+name = "riskcalc"
+version = "0.1.0"
+edition = "2024"
+author = "Volker Schwaberow <volker@schwaberow.de>"
+description = "A library for risk analysis and Monte Carlo simulation"
+license = "MIT"
+homepage = "https://schwaberow.de"
+repository = "https://github.com/vschwaberow/riskcalc"
+
+[dependencies]
+rand = "0.8"
+statrs = "0.17"
+thiserror = "2.0.12"
+
+[dev-dependencies]
+approx = "0.5"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
