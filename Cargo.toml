@@ -9,7 +9,7 @@ homepage = "https://schwaberow.de"
 repository = "https://github.com/vschwaberow/riskcalc"
 
 [dependencies]
-rand = "0.8"
+rand = "0.9"
 statrs = "0.17"
 thiserror = "2.0.12"
 
